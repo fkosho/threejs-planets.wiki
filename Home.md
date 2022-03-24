@@ -1,8 +1,7 @@
-**Introduction**
 ### Introduction
 
 
-**Developer Guide**
-Engineering policy
+### Developer Guide
+[Engineering policy](https://github.com/fkosho/threejs-planets/wiki/Engineering-Policy)
 
-**Demo**
+### Demo Page
