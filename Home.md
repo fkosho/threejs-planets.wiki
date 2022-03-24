@@ -7,7 +7,7 @@
 []()  
 
 # Libraries and Plugins Reference
-## Three.js
+## three.js
 [three.js](https://threejs.org/)  
 
 ## React
